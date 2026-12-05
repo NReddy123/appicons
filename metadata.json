@@ -1,0 +1,6 @@
+{
+  "name": "appicons",
+  "description": "Desktop application icon studio for generating, refining, previewing, and packaging macOS, Windows, and Linux icons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
